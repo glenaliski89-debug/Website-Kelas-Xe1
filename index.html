@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XE1 SEMANSAKAL | Class Identity</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Lightbox Modal (Untuk Foto Melebar) -->
+    <div id="lightbox" class="fixed inset-0 z-[100] hidden bg-black/95 flex items-center justify-center p-4 cursor-zoom-out">
+        <button id="closeLightbox" class="absolute top-6 right-6 text-white/50 hover:text-white transition">
+            <i data-lucide="x" class="w-10 h-10"></i>
+        </button>
+        <img id="lightboxImg" src="" alt="Fullscreen" class="max-w-full max-h-full rounded-lg shadow-2xl transform transition-transform duration-300">
+    </div>
+
+    <!-- Navigasi -->
+    <nav class="fixed w-full z-50 glass-nav px-6 py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <h1 class="text-xl font-bold tracking-widest neon-glow-text uppercase">XE1 <span class="text-white">SMANSAKAL</span></h1>
+            <div class="hidden md:flex space-x-8 text-xs uppercase tracking-widest font-semibold">
+                <a href="#home" class="hover:text-purple-400 transition">Beranda</a>
+                <a href="#struktur" class="hover:text-purple-400 transition">Struktur</a>
+                <a href="#jadwal" class="hover:text-purple-400 transition">Jadwal</a>
+                <a href="#murid" class="hover:text-purple-400 transition">Murid</a>
+                <a href="#album" class="hover:text-purple-400 transition">Album</a>
+                <a href="#pesan" class="hover:text-purple-400 transition">Pesan</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative pt-40 pb-20 px-6 overflow-hidden">
+        <div class="bg-glow"></div>
+        <div class="max-w-7xl mx-auto text-center relative z-10">
+            <h2 class="text-sm font-bold tracking-[0.3em] text-purple-400 mb-4 uppercase">Sepuluh E Satu</h2>
+            <h1 class="text-5xl md:text-8xl font-bold mb-8 tracking-tighter">
+                Elegansi Dalam <br><span class="neon-glow-text">Kebersamaan.</span>
+            </h1>
+            <div class="flex flex-wrap justify-center gap-8 mt-12">
+                <div class="text-center">
+                    <p class="text-4xl font-light">36</p>
+                    <p class="text-[10px] uppercase tracking-widest text-gray-500 mt-2">Total Murid</p>
+                </div>
+                <div class="w-px h-12 bg-white/10"></div>
+                <div class="text-center">
+                    <p class="text-4xl font-light">2026</p>
+                    <p class="text-[10px] uppercase tracking-widest text-gray-500 mt-2">Angkatan</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Struktur Organisasi -->
+    <section id="struktur" class="py-20 px-6">
+        <div class="max-w-6xl mx-auto text-center">
+            <h2 class="text-2xl font-bold mb-12 tracking-widest uppercase">Struktur Kelas</h2>
+            <div class="grid md:grid-cols-3 gap-8 items-start">
+                
+                <div class="neon-card rounded-3xl overflow-hidden md:col-span-1 cursor-zoom-in group">
+                    <div class="aspect-[4/5] bg-zinc-900 relative overflow-hidden">
+                        <img src="https://cdn.discordapp.com/attachments/1425880592242970665/1467021722325618719/IMG-20251219-WA0162.jpg?ex=697eddf2&is=697d8c72&hm=8ab4991d4751a400877e7c73135b5916c9c82c8c358cdff859a23282a8724e6f&" 
+                             alt="Wali Kelas" 
+                             class="w-full h-full object-cover opacity-60 group-hover:scale-110 transition duration-500 gallery-trigger">
+                        <div class="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-black to-transparent text-left pointer-events-none">
+                            <p class="text-purple-400 font-bold tracking-widest text-[10px] mb-1 uppercase">Wali Kelas</p>
+                            <h3 class="text-xl font-bold">Siti Neng Mariyam, S.Pd.</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="md:col-span-2 space-y-4">
+                    <div class="p-6 neon-card rounded-2xl flex justify-between items-center">
+                        <div class="text-left">
+                            <p class="text-[10px] text-purple-400 uppercase font-bold tracking-widest">Ketua Kelas</p>
+                            <p class="text-lg font-semibold">Faki</p>
+                        </div>
+                        <i data-lucide="crown" class="text-purple-500/40"></i>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="p-6 neon-card rounded-2xl text-left">
+                            <p class="text-[10px] text-purple-400 uppercase font-bold tracking-widest">Sekretaris</p>
+                            <p class="text-lg font-semibold">Darmadi</p>
+                        </div>
+                        <div class="p-6 neon-card rounded-2xl text-left">
+                            <p class="text-[10px] text-purple-400 uppercase font-bold tracking-widest">Bendahara</p>
+                            <p class="text-lg font-semibold">Lolita</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Jadwal -->
+    <section id="jadwal" class="py-24 px-6 bg-zinc-950/30">
+        <div class="max-w-7xl mx-auto text-center">
+            <h2 class="text-2xl font-bold mb-12 tracking-widest uppercase">Jadwal Harian</h2>
+            <div id="jadwal-grid"></div>
+        </div>
+    </section>
+
+    <!-- Album -->
+    <section id="album" class="py-24 px-6 bg-zinc-950/30">
+        <div class="max-w-7xl mx-auto text-center mb-16">
+            <h2 class="text-2xl font-bold tracking-widest uppercase">Galeri Kelas</h2>
+            <p class="text-xs text-gray-500 mt-2 italic">Klik foto untuk memperbesar</p>
+        </div>
+
+        <div class="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-4">
+            <div class="aspect-square neon-card rounded-2xl overflow-hidden cursor-zoom-in group">
+                <img src="https://cdn.discordapp.com/attachments/1425880592242970665/1467021722325618719/IMG-20251219-WA0162.jpg?ex=697eddf2&is=697d8c72&hm=8ab4991d4751a400877e7c73135b5916c9c82c8c358cdff859a23282a8724e6f&" 
+                     class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition duration-500 gallery-trigger" alt="Kegiatan 1">
+            </div>
+            <div class="aspect-square neon-card rounded-2xl overflow-hidden cursor-zoom-in group">
+                <img src="https://cdn.discordapp.com/attachments/1425880592242970665/1467021722006982717/IMG-20251219-WA0165.jpg?ex=697eddf2&is=697d8c72&hm=04772b3fcc7b8015ac5bc77fa79080fc000150dfea5a5975b401bc32a76ad424&" 
+                
+                     class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition duration-500 gallery-trigger" alt="Kegiatan 2">
+            </div>
+            <div class="aspect-square neon-card rounded-2xl overflow-hidden cursor-zoom-in group">
+                <img src="https://cdn.discordapp.com/attachments/1425880592242970665/1467021722669814021/IMG-20251219-WA0163.jpg?ex=697eddf2&is=697d8c72&hm=99ec26302b66b41567efbf2c1f5ed5f67fa3046d1e3c08911b7aa901dc4b215a&" 
+                
+                     class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition duration-500 gallery-trigger" alt="Kegiatan 3">
+            </div>
+            <div class="aspect-square neon-card rounded-2xl overflow-hidden cursor-zoom-in group">
+                <img src="https://cdn.discordapp.com/attachments/1425880592242970665/1467359518236086334/IMG-20251125-WA0093.jpg?ex=6980188b&is=697ec70b&hm=71773769544abece30d464ab8d7ca080d22ebecdb5ddb14b41a8f13d57a422e2&" 
+                     class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition duration-500 gallery-trigger" alt="Kegiatan 4">
+            </div>
+
+
+              <div class="aspect-square neon-card rounded-2xl overflow-hidden cursor-zoom-in group">
+                <img src="https://cdn.discordapp.com/attachments/1425880592242970665/1467359517489631283/IMG-20251125-WA0101.jpg?ex=6980188b&is=697ec70b&hm=935d98ab2f179eaba9f3c33e2a87158dc351270aeac50b14736f8f343c11494f&" 
+                     class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition duration-500 gallery-trigger" alt="Kegiatan 5">
+            </div>
+
+            <div class="aspect-square neon-card rounded-2xl overflow-hidden cursor-zoom-in group">
+                <img src="https://cdn.discordapp.com/attachments/1425880592242970665/1467359517074260091/IMG-20251125-WA0099.jpg?ex=6980188b&is=697ec70b&hm=52c40c4b80c524ccbeefb08f77ff9b7215772343b9ab7f5ec4c3698afe8b0e57&" 
+                     class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition duration-500 gallery-trigger" alt="Kegiatan 6">
+            </div>
+
+            <div class="aspect-square neon-card rounded-2xl overflow-hidden cursor-zoom-in group">
+                <img src="https://cdn.discordapp.com/attachments/1425880592242970665/1467359518693396717/IMG-20251125-WA0091.jpg?ex=6980188b&is=697ec70b&hm=63d7351a778b971f21b818c54bd34d6502ff96310d8d6e771f2870c4dfcb24d8&" 
+                     class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition duration-500 gallery-trigger" alt="Kegiatan 7">
+            </div>
+
+            <div class="aspect-square neon-card rounded-2xl overflow-hidden cursor-zoom-in group">
+                <img src="https://cdn.discordapp.com/attachments/1425880592242970665/1467359519389782049/IMG-20251125-WA0095.jpg?ex=6980188b&is=697ec70b&hm=799a0c29dcc22bafe760063db3091b3724c0bdacdd67ae2c64042285f7a46f0b&" 
+                     class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition duration-500 gallery-trigger" alt="Kegiatan 8">
+            </div>
+
+            <div class="aspect-square neon-card rounded-2xl overflow-hidden cursor-zoom-in group">
+                <img src="https://media.discordapp.net/attachments/1425880592242970665/1467021624426631280/IMG-20260129-WA0002.jpg?ex=697f869b&is=697e351b&hm=2366904b69d840c4c67aaeb500cfc0df88b5d5ef16c54791161bfb8713af4537&=&format=webp&width=891&height=501" 
+                     class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition duration-500 gallery-trigger" alt="Kegiatan 9">
+            </div>
+
+            <div class="aspect-square neon-card rounded-2xl overflow-hidden cursor-zoom-in group">
+                <img src="https://media.discordapp.net/attachments/1425880592242970665/1467021624426631280/IMG-20260129-WA0002.jpg?ex=697f869b&is=697e351b&hm=2366904b69d840c4c67aaeb500cfc0df88b5d5ef16c54791161bfb8713af4537&=&format=webp&width=891&height=501" 
+                     class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition duration-500 gallery-trigger" alt="Kegiatan 10">
+            </div>
+            
+        </div>
+    </section>
+
+
+    <!-- Murid Section -->
+    <section id="murid" class="py-24 px-6">
+        <div class="max-w-7xl mx-auto text-center">
+            <h2 class="text-2xl font-bold mb-12 tracking-widest uppercase">Daftar Murid</h2>
+            <div id="murid-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4"></div>
+        </div>
+    </section>
+
+    <!-- Pesan -->
+    <section id="pesan" class="py-24 px-6 mb-20">
+        <div class="max-w-4xl mx-auto">
+            <div class="neon-card p-8 md:p-12 rounded-[2.5rem]">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl font-bold mb-2">Pesan Untuk XE1</h2>
+                </div>
+                <form id="messageForm" class="space-y-6 mb-12 text-left">
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <input type="text" id="senderName" required placeholder="Nama Kamu" class="custom-input w-full px-5 py-4 rounded-xl text-sm">
+                        <select id="msgType" class="custom-input w-full px-5 py-4 rounded-xl text-sm">
+                            <option>Motivasi</option>
+                            <option>Saran</option>
+                            <option>Comedy</option>
+                        </select>
+                    </div>
+                    <textarea id="msgContent" required rows="3" placeholder="Tulis pesan..." class="custom-input w-full px-5 py-4 rounded-xl text-sm"></textarea>
+                    <button type="submit" class="w-full bg-purple-600 hover:bg-purple-700 text-white font-bold py-4 rounded-xl transition-all shadow-lg active:scale-95">
+                        Kirim Pesan
+                    </button>
+
+                    </form>
+                <div id="messageWall" class="space-y-4 max-h-[400px] overflow-y-auto pr-2 text-left"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 text-center text-gray-600 text-[10px] tracking-[0.4em] uppercase">
+        XE1 SMANSAKAL &bull; 2026
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

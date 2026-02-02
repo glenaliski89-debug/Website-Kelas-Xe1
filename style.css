@@ -1,0 +1,119 @@
+:root {
+    --neon-violet: #8b5cf6;
+    --bg-black: #08080a;
+}
+
+body {
+    background-color: var(--bg-black);
+    color: #f8fafc;
+    overflow-x: hidden;
+}
+
+/* Nav */
+.glass-nav {
+    background: rgba(8, 8, 10, 0.8);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Neon Effects */
+.neon-glow-text {
+    color: #ddd6fe;
+    text-shadow: 0 0 15px rgba(139, 92, 246, 0.4);
+}
+
+.neon-card {
+    background: rgba(18, 18, 20, 0.8);
+    border: 1px solid rgba(139, 92, 246, 0.1);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+    transition: all 0.3s ease;
+}
+.neon-card:hover {
+    border-color: rgba(139, 92, 246, 0.4);
+    box-shadow: 0 0 20px rgba(139, 92, 246, 0.1);
+    transform: translateY(-2px);
+}
+
+/* Schedule List */
+.schedule-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.schedule-item:last-child {
+    border-bottom: none;
+}
+
+.subject-tag {
+    font-weight: 500;
+    font-size: 0.85rem;
+    color: #e2e8f0;
+}
+
+.time-tag {
+    font-family: monospace;
+    font-size: 0.8rem;
+    color: var(--neon-violet);
+    background: rgba(139, 92, 246, 0.05);
+    padding: 3px 10px;
+    border-radius: 4px;
+}
+
+/* Murid Grid */
+.murid-card {
+    padding: 1rem;
+    text-align: left;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.murid-no {
+    font-size: 0.7rem;
+    color: var(--neon-violet);
+    font-weight: bold;
+    opacity: 0.5;
+}
+
+.murid-name {
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+/* Background Glow */
+.bg-glow {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    height: 600px;
+    background: radial-gradient(circle at 50% 0%, rgba(139, 92, 246, 0.12) 0%, transparent 60%);
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* Forms */
+.custom-input {
+    background: rgba(255, 255, 255, 0.02) !important;
+    border: 1px solid rgba(255, 255, 255, 0.05) !important;
+    color: white !important;
+    transition: border 0.3s;
+}
+
+.custom-input:focus {
+    border-color: var(--neon-violet) !important;
+}
+
+.message-bubble {
+    background: rgba(255, 255, 255, 0.01);
+    border-left: 2px solid var(--neon-violet);
+    padding: 1rem;
+    border-radius: 0 12px 12px 0;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-thumb { background: #2d2d30; border-radius: 10px; }
